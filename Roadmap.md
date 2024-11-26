@@ -6,12 +6,13 @@ Open Payments Php Library will follow the typescript implementation of the Inter
 
 # Roadmap Overview
 We target the first release of the library by the end of the 2024 year.
+
 # Feature Roadmap
 * add Open API specs + generated code
 * add http signature functionality
 * add client and service to work with wallet server
-* add Authenticated client logicservice to work with auth server
-* add  service to work with auth server
+* add Authenticated client logic 
+* add services and tests to implement Open Payments standard
 
 # Milestones
 * add Open API specs + generated Open API code - completed
