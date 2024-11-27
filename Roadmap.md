@@ -15,15 +15,18 @@ We target the first release of the library by the end of the 2024 year.
 * add services and tests to implement Open Payments standard
 
 # Milestones
-* add Open API specs + generated Open API code - completed
-* integrate http signature functionality - On progress - target due date: Nov 29 2024
-* Unauthenticated Client read wallet server addresses - completed
-* Authenticated Client setup - On progress - target due date: Nov 29 2024
-* Grant Service -  On progress - target due date: Nov 29 2024
-* Token Service - TO DO - target due date: Dec 6 2024
-* Incoming Payment Service - TO DO - target due date: Dec 6 2024
-* Quote Service -  TO DO - target due date: Dec 13 2024
-* Outgoing Payment Service -  TO DO - target due date: Dec 13 2024
+
+Milestone | Status | Target Due Date
+--- | --- | ---
+Open API specs + generated Open API code | completed | 
+Unauthenticated Client read wallet server addresses | completed |
+integrate http signature | On progress | Nov 29 2024
+Authenticated Client setup |  On progress | Nov 29 2024
+Grant Service | TO DO | Nov 29 2024
+Token Service | TO DO | Dec 6 2024
+Incoming Payment Service | TO DO | Dec 6 2024
+Quote Service | TO DO | Dec 13 2024
+Outgoing Payment Service | TO DO | Dec 13 2024
 
 # Dependencies and Risks
 - PHP 8.3+
