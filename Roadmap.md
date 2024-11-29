@@ -20,9 +20,9 @@ Milestone | Status | Target Due Date
 --- | --- | ---
 Open API specs + generated Open API code | completed | 
 Unauthenticated Client read wallet server addresses | completed |
-integrate http signature | On progress | Nov 29 2024
-Authenticated Client setup |  On progress | Nov 29 2024
-Grant Service | TO DO | Nov 29 2024
+integrate http signature | completed | Nov 29 2024
+Authenticated Client setup |  completed | Nov 29 2024
+Grant Service | completed | Nov 29 2024
 Token Service | TO DO | Dec 6 2024
 Incoming Payment Service | TO DO | Dec 6 2024
 Quote Service | TO DO | Dec 13 2024
